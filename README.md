@@ -69,7 +69,7 @@ against the analytical expression.
 ### 1.3. Symbolic equilibrium and next-generation threshold
 
 `symbolic_analysis()` uses `SymPy` to solve for the misinformation-free
-equilibrium (DFE), at which $E^*=S^*=R^*=0$ and recruitment balances mortality
+equilibrium (DFE), at which $E^{*}=S^{*}=R^{*}=0$ and recruitment balances mortality
 in $I$. It then forms the next-generation matrices for the infected variables
 $x=(E,S)^\mathsf{T}$. With the convention $\dot x=\mathcal{F}(x)-\mathcal{V}(x)$,
 the Jacobians at the DFE are
@@ -90,10 +90,10 @@ $$
 
 The next-generation matrix is $K=FV^{-1}$. Its nonzero eigenvalue is the
 control reproduction threshold, which the script obtains as
-$\operatorname{tr}(K)$:
+$\mathrm{tr}(K)$:
 
 $$
-(I^*,E^*,S^*,R^*)=
+(I^{*},E^{*},S^{*},R^{*})=
 \left(\frac{\Lambda}{\mu},0,0,0\right),
 \qquad
 \mathcal{R}_c =
@@ -103,7 +103,7 @@ $$
 
 The saturation parameter $\alpha$ does not appear in this threshold because
 the derivative of $\lambda(I,S)$ with respect to the infected spreader
-variable at $S=0$ is $\beta I^*$; the Holling denominator equals one at the
+variable at $S=0$ is $\beta I^{*}$; the Holling denominator equals one at the
 DFE.
 
 ### 1.4. ODE integration and verification
